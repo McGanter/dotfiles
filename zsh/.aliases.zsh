@@ -9,7 +9,5 @@ gacm() {
 }
 
 # 更改提示符样式
-KERNEL_LAB_OLD_PS1="$PS1"
-
 PROMPT='%B%F{green}%n%f@%F{yellow}%m%f %F{cyan}%~%f%b
 %B%#%b '
